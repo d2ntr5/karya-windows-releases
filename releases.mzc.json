@@ -2,6 +2,28 @@
     "Assets":  [
                    {
                        "PackageId":  "KaryaMZC",
+                       "Version":  "1.0.11",
+                       "Type":  "Delta",
+                       "FileName":  "KaryaMZC-1.0.11-mzc-delta.nupkg",
+                       "SHA1":  "4C98486E5BAF4013CB3CA519B750DAD7E384927F",
+                       "SHA256":  "4B104ED73118EC5E1008D7182D194D608386C4DDDFE06BF0FF2D81901DFD2E07",
+                       "Size":  122243,
+                       "NotesMarkdown":  "- 업데이트를 맥판과 같은 공개 저장소 `d2ntr5/karya-mzc-releases`에서 받습니다(설정 › 업데이트의 확인 명령 주소도 바뀜). 이전 판은 이번 업데이트 한 번으로 새 저장소를 보게 되며, 사용하는 데 달라지는 것은 없습니다.",
+                       "NotesHTML":  "\u003cul\u003e\n\u003cli\u003e업데이트를 맥판과 같은 공개 저장소 \u003ccode\u003ed2ntr5/karya-mzc-releases\u003c/code\u003e에서 받습니다(설정 › 업데이트의 확인 명령 주소도 바뀜). 이전 판은 이번 업데이트 한 번으로 새 저장소를 보게 되며, 사용하는 데 달라지는 것은 없습니다.\u003c/li\u003e\n\u003c/ul\u003e"
+                   },
+                   {
+                       "PackageId":  "KaryaMZC",
+                       "Version":  "1.0.11",
+                       "Type":  "Full",
+                       "FileName":  "KaryaMZC-1.0.11-mzc-full.nupkg",
+                       "SHA1":  "4CEC7A38576D4B78AF98D2A19DC75BE9DBBA7A60",
+                       "SHA256":  "07A7900BBD0D4336E4E6B742CD3C95AB45FD3D81EDB648FCA0C6CB58ACCDE480",
+                       "Size":  73680840,
+                       "NotesMarkdown":  "- 업데이트를 맥판과 같은 공개 저장소 `d2ntr5/karya-mzc-releases`에서 받습니다(설정 › 업데이트의 확인 명령 주소도 바뀜). 이전 판은 이번 업데이트 한 번으로 새 저장소를 보게 되며, 사용하는 데 달라지는 것은 없습니다.",
+                       "NotesHTML":  "\u003cul\u003e\n\u003cli\u003e업데이트를 맥판과 같은 공개 저장소 \u003ccode\u003ed2ntr5/karya-mzc-releases\u003c/code\u003e에서 받습니다(설정 › 업데이트의 확인 명령 주소도 바뀜). 이전 판은 이번 업데이트 한 번으로 새 저장소를 보게 되며, 사용하는 데 달라지는 것은 없습니다.\u003c/li\u003e\n\u003c/ul\u003e"
+                   },
+                   {
+                       "PackageId":  "KaryaMZC",
                        "Version":  "1.0.10",
                        "Type":  "Full",
                        "FileName":  "KaryaMZC-1.0.10-mzc-full.nupkg",
